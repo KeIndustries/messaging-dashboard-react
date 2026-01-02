@@ -1,20 +1,21 @@
-# Messaging Dashboard (Demo)
+# Messaging Dashboard (React)
 
-A lightweight messaging dashboard inspired by B2B WhatsApp platforms.
+Frontend messaging dashboard demo inspired by B2B business messaging tools.
 
-Features:
-- Login with route protection
-- Conversations with unread badges
-- Searchable conversation list
-- Per-conversation messages
+## Features
+- Login + protected routes (React Router)
+- Conversation list with search + unread badges
+- Message threads per conversation
 - Optimistic message sending
-- Fake async backend layer
+- Async API abstraction (fake backend layer)
 
-Tech:
+## Tech Stack
 - React
 - React Router
 - Vite
+- JavaScript (ES6+)
 
-Run:
+## Run locally
+```bash
 npm install
 npm run dev
